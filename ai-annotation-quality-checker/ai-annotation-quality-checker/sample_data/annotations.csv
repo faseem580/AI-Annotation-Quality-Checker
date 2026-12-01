@@ -1,0 +1,11 @@
+record_id,text,label,annotator
+A001,My order arrived late,complaint,Reviewer A
+A002,Thank you for the quick help,positive,Reviewer B
+A003,,neutral,Reviewer A
+A004,The app crashes on login,technical,Reviewer B
+A004,The app crashes on login,billing,Reviewer A
+A006,   Please call me back   ,neutral,Reviewer C
+A007,I was charged twice,billing,Reviewer A
+A008,I was charged twice,complaint,Reviewer B
+A009,Great experience,positive ,Reviewer C
+A010,Where is my package?,shipping,Reviewer B
